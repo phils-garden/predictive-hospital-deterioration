@@ -1,0 +1,5 @@
+# Ignore the entire data folder
+/data/
+
+# Ignore Jupyter temporary checkpoints
+.ipynb_checkpoints/
