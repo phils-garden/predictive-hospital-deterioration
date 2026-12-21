@@ -1,5 +1,14 @@
-# Ignore the entire data folder
+
+# Ignore the patient data folder
 /data/
 
 # Ignore Jupyter temporary checkpoints
 .ipynb_checkpoints/
+
+# Ignore Python cache files
+__pycache__/
+*.py[cod]
+
+# Ignore virtual environments
+venv/
+.venv/
